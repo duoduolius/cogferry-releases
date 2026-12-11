@@ -1,5 +1,7 @@
 # Cogferry
 
+Cogferry 基于开源项目 DeepSeek Harness 和 DS-Bot 构建，现已开放 Mac 和 Windows 测试版下载。DeepSeek Harness 提供桌面应用底座，Fei-Craft 的 DS-Bot 提供 Bot 会话能力。Cogferry 开发了邮件工作台，并把邮件问答接入墩墩私聊。当前公开提供测试安装包和使用说明，Cogferry 自有源码暂未公开。上游项目继续遵循各自的许可证。
+
 Cogferry 把邮件工作台和 DS BOT 放在同一个桌面应用里。选中一封邮件，点「墩一下」就能请墩墩帮你读信，再到 DS BOT 里接着聊。此仓库提供由 Cogferry 项目打包的桌面安装程序和版本说明。
 
 ## 下载 Cogferry Test 1.2.0
