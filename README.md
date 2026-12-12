@@ -23,6 +23,14 @@ Mac 可从苹果菜单的「关于本机」查看芯片和系统版本。Windows
 2. 打开 **DS BOT → 墩墩**，按提示登录自己的模型账号、填写自己的 API Key，或在设置里配置可用模型。问答会调用你选定的模型服务，试用时可准备一封无敏感内容的测试邮件。
 3. 在**邮件**里连接自己的测试邮箱。打开一封测试邮件，点「墩一下」，问「这封邮件要我做什么？」。收到与邮件内容相符的回答后，点「在 DS Bot 中查看」。能看到刚才的问题和回答，并能接着追问，就说明邮件和墩墩已经连通。
 
+## 第三方许可与字体
+
+2026 年 12 月 12 日更新了两个安装包，保留原下载地址。部分导航和邮件图标改用 Lucide，安装包补充了第三方许可证、NOTICE、字体来源及对应库的源码获取说明。安装后可离线查看。
+
+- **Mac** 在「访达 → 应用程序」中右键点 Cogferry Test，选「显示包内容」，打开 `Contents/Resources/ThirdParty/NOTICE.txt`。
+- **Windows** 按 `Win + R`，粘贴 `%LOCALAPPDATA%\Programs\Cogferry Test\resources\ThirdParty` 并回车，打开 `NOTICE.txt`。
+- 在同一目录下，`Plugins/Fonts` 收录邮件和 Bot 字体说明，`Runtime` 收录宿主依赖与字体声明，`Native/NATIVE-SOURCES.md` 提供第三方库的版本、源码、补丁和构建信息。
+
 ## 内容来源与致谢
 
 | 内容 | 来源及本版改动 |
